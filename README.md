@@ -194,21 +194,27 @@ Annamacharya Institute of Technology and Sciences, Kadapa, Andhra Pradesh.
 - Authentication workflow optimization resulting in 40% fewer login failures.
 - Organized 10+ technical events and workshops as Student Coordinator of the ECE Club.
 - Mentored a 5-member team and coordinated events with 200+ attendees.
-
-[ADD ADDITIONAL CERTIFICATIONS OR COURSE LINKS HERE]
-
 ---
 
 ## GitHub Statistics
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Vinodambarapu267&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Statistics"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vinodambarapu267&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Vinodambarapu267&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
-</p>
+  <img height="165"
+       src="https://github-readme-stats.vercel.app/api?username=Vinodambarapu267&show_icons=true&theme=tokyonight&hide_border=true"
+       alt="GitHub Statistics" />
+
+  <img height="165"
+       src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vinodambarapu267&layout=compact&theme=tokyonight&hide_border=true"
+       alt="Top Languages" />
+
+  <br/><br/>
+
+  <img
+       src="https://streak-stats.demolab.com?user=Vinodambarapu267&theme=tokyonight&hide_border=true"
+       alt="GitHub Contribution Streak" />
+
+</div>
 
 ---
 
