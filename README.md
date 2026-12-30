@@ -11,7 +11,7 @@ Username: Vinodambarapu267
 
 <p align="center">
   <a href="https://github.com/Vinodambarapu267">
-    <img src="https://komarev.com/ghpvc/?username=Vinodambarapu267&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=Vinodambarapu267-new&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
   </a>
 </p>
 
